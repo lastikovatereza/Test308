@@ -1,0 +1,99 @@
+Nastavení
+git config --global user.name "Tvoje Jméno"
+git config --global user.email "tvuj@email.com"
+
+
+Nastavení autora commitů.
+
+Inicializace a klonování
+git init
+
+
+Vytvoří nový Git repozitář v aktuální složce.
+
+git clone <url>
+
+
+Naklonuje existující repozitář z GitHubu/GitLabu/Bitbucketu.
+
+Základní práce se změnami
+git status
+
+
+Zobrazí stav souborů (nové, změněné, připravené ke commitu).
+
+git add <soubor>
+git add .
+
+
+Přidá soubory do staging area (příprava na commit).
+
+git commit -m "Popis změny"
+
+
+Uloží změny do historie.
+
+git log
+
+
+Zobrazí historii commitů.
+
+Práce s větvemi (branches)
+git branch
+
+
+Seznam větví.
+
+git branch <nazev-vetve>
+
+
+Vytvoří novou větev.
+
+git checkout <nazev-vetve>
+git switch <nazev-vetve>
+
+
+Přepnutí do jiné větve.
+
+git merge <nazev-vetve>
+
+
+Sloučí větev do aktuální.
+
+Práce s remote repozitářem
+git remote -v
+
+
+Zobrazí nastavené vzdálené repozitáře.
+
+git push origin <branch>
+
+
+Nahraje změny na vzdálený repozitář.
+
+git pull
+
+
+Stáhne a sloučí změny z remote.
+
+git fetch
+
+
+Stáhne změny z remote, ale nesloučí je.
+
+Ostatní užitečné
+git diff
+
+
+Zobrazí rozdíly ve změněných souborech.
+
+git reset --hard <commit_id>
+
+
+Vrátí repozitář do stavu konkrétního commitu (pozor – smaže změny).
+
+git stash
+git stash pop
+
+
+Dočasně uloží změny stranou a později je vrátí.
